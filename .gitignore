@@ -1,0 +1,9 @@
+*.csv
+!results/model_comparison.csv
+models_saved/
+*.joblib
+*.pkl
+__pycache__/
+*.pyc
+venv/
+.venv/
